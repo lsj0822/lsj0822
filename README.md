@@ -3,7 +3,7 @@
 # 👨‍💻 깊은 고민으로 세상을 바꾸고 싶은 이성준입니다
 시스템이 실제로 어떻게 움직이는지 깊이 파악하고, 프로젝트를 통하여 세 차례의 개발 사이클을 직접 이끌며 풀스택 개발자로서 탄탄한 기반을 다져왔습니다.
 운영체제, 자료구조 등 기본적인 CS 지식을 바탕으로 메모리와 데이터의 흐름, 시스템 내부 구조를 파악하며 개발합니다.
-특히 800일 동안 1800개 이상의 알고리즘 문제를 해결하며(백준 다이아몬드 V) 최적화 역량을 길렀고, 실제 게임 프로젝트에서 시간복잡도를 O(N^2)에서 O(N)으로, 로딩 시간을 20초에서 3.6초로 개선한 경험이 있습니다.
+특히 800일 동안 1800개 이상의 알고리즘 문제를 해결하며(백준 다이아몬드 IV) 최적화 역량을 길렀고, 실제 게임 프로젝트에서 시간복잡도를 O(N^2)에서 O(N)으로, 로딩 시간을 20초에서 3.6초로 개선한 경험이 있습니다.
 업무의 알파부터 오메가까지 이해하고 주어진 분야의 최적화에 기여하는 개발자가 되고 싶습니다.<br>
 
 ## 🎓 Education
@@ -19,6 +19,12 @@
 - **어학 능력:** OPIc IM2 (2025.03.12)
 
 ## 🚀 Projects
+
+### [보건복지부 마이차트 서비스 개선 사업]
+- **기간:** 2026.09 - 2026.11
+- **프로젝트 인원:** 5인
+- **역량 및 기술:** 풀스택 / Java Spring(eGovFramework), JSP, myBatis, MS SQL
+- **주요 성과:**
 
 ### [ParaDICE] 로그라이크 RPG 게임
 - **서비스 링크:** [🎮Steam](https://store.steampowered.com/app/4446490/paraDICE/) | [📱Play Store](https://play.google.com/store/apps/details?id=com.justgg.paradice&hl=ko)
@@ -78,4 +84,3 @@
 
 ### Problem Solving
 [![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=lsj0822)](https://solved.ac/lsj0822)
-![mazandi profile](http://mazandi.herokuapp.com/api?handle=lsj0822&theme=warm)
